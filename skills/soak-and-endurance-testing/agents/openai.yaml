@@ -1,0 +1,4 @@
+interface:
+  display_name: "Soak and Endurance Testing"
+  short_description: "Find leaks, drift, and long-run failures"
+  default_prompt: "Use $soak-and-endurance-testing to design a 24/7 soak test with degradation and recovery checks."

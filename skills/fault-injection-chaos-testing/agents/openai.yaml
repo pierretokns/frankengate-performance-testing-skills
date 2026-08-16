@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fault Injection and Chaos Testing"
+  short_description: "Test failure isolation and recovery"
+  default_prompt: "Use $fault-injection-chaos-testing to plan a controlled fault-injection or chaos experiment."

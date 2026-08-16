@@ -1,0 +1,4 @@
+interface:
+  display_name: "PostgreSQL and Kubernetes Scale Testing"
+  short_description: "Validate EKS, PostgreSQL, and rollout limits"
+  default_prompt: "Use $postgresql-kubernetes-scale-testing to test PostgreSQL-backed Kubernetes scaling, upgrades, or pod loss."

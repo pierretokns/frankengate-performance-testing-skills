@@ -1,0 +1,4 @@
+interface:
+  display_name: "Load and Capacity Testing"
+  short_description: "Measure throughput, saturation, and capacity"
+  default_prompt: "Use $load-capacity-testing to design a load, stress, spike, or capacity test for this service."

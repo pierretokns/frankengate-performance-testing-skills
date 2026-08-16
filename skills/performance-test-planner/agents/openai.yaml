@@ -1,0 +1,4 @@
+interface:
+  display_name: "Performance Test Planner"
+  short_description: "Choose and design evidence-driven scale tests"
+  default_prompt: "Use $performance-test-planner to select the right performance test and define its evidence contract."

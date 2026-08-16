@@ -1,0 +1,4 @@
+interface:
+  display_name: "Concurrency and Contention Testing"
+  short_description: "Expose races, deadlocks, and backpressure bugs"
+  default_prompt: "Use $concurrency-contention-testing to test cancellation, contention, queueing, and concurrent state transitions."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Profiling and Tail Latency"
+  short_description: "Attribute CPU, memory, I/O, and tail latency"
+  default_prompt: "Use $profiling-and-tail-latency to profile a Go service and explain its p99 or resource bottleneck."
