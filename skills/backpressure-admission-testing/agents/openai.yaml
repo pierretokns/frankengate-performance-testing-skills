@@ -1,0 +1,4 @@
+interface:
+  display_name: "Backpressure and Admission Testing"
+  short_description: "Find queue, bulkhead, and overload failures"
+  default_prompt: "Use $backpressure-admission-testing to test overload behavior, fairness, cancellation, and capacity recovery."

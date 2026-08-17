@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Gateway Performance Testing"
+  short_description: "Model agent fanout, tools, streams, and quotas"
+  default_prompt: "Use $agent-gateway-performance-testing to design an evidence-driven workload for an MCP or agent gateway."
