@@ -1,0 +1,4 @@
+interface:
+  display_name: "Zero-Downtime Upgrade Testing"
+  short_description: "Prove safe mixed-version rolling upgrades"
+  default_prompt: "Use $zero-downtime-upgrade-testing to build a mixed-version, migration, rollback, and stream-safe upgrade drill."
